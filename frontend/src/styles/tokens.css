@@ -1,0 +1,79 @@
+/* ── Design Tokens — Minimalist House Style ── */
+
+:root {
+  /* Surface */
+  --color-surface-primary: #ffffff;
+  --color-surface-secondary: #f8f9fa;
+  --color-surface-tertiary: #f1f3f5;
+
+  /* Text */
+  --color-text-primary: #212529;
+  --color-text-secondary: #495057;
+  --color-text-tertiary: #868e96;
+
+  /* Border */
+  --color-border: #dee2e6;
+  --color-border-light: #e9ecef;
+
+  /* Accent */
+  --color-accent: #4c6ef5;
+  --color-accent-hover: #4263eb;
+  --color-accent-light: #dbe4ff;
+
+  /* Semantic */
+  --color-success: #40c057;
+  --color-warning: #fab005;
+  --color-danger: #fa5252;
+  --color-danger-hover: #e03131;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+}
+
+.dark {
+  --color-surface-primary: #0f1117;
+  --color-surface-secondary: #1a1d27;
+  --color-surface-tertiary: #252836;
+
+  --color-text-primary: #e9ecef;
+  --color-text-secondary: #adb5bd;
+  --color-text-tertiary: #6c757d;
+
+  --color-border: #2d3143;
+  --color-border-light: #252836;
+
+  --color-accent: #748ffc;
+  --color-accent-hover: #91a7ff;
+  --color-accent-light: #1c2541;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
